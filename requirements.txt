@@ -1,0 +1,4 @@
+# Dépendances optionnelles pour la génération de courbes.
+# Le module de calcul et d'analyse CLI fonctionne uniquement avec la bibliothèque standard Python.
+numpy>=1.26
+matplotlib>=3.8
